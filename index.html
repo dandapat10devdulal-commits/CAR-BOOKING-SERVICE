@@ -17,49 +17,6 @@ body { background-color: #f0f4f8; margin: 0; padding: 15px; display: flex; justi
 .refresh-btn { background: #1976d2; color: #fff; border: none; border-radius: 6px; padding: 5px 10px; font-size: 11.5px; font-weight: 600; cursor: pointer; }
 .refresh-btn:hover { background: #0d47a1; }
 
-/* ১০০+ গাড়ির জন্য কমপ্যাক্ট অ্যাকর্ডিয়ন + সার্চ + ফিল্টার ফ্লিট ড্যাশবোর্ড */
-.fleet-live-panel { background: #f8fbff; border-bottom: 1px solid #d0e3ff; padding: 11px 15px; }
-.fleet-live-title { font-size: 12.5px; font-weight: 700; color: #0d47a1; display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 6px; flex-wrap: wrap; }
-.fleet-total-pill { background: #1b5e20; color: #fff; padding: 3px 9px; border-radius: 12px; font-size: 11px; font-weight: 700; }
-.fleet-total-pill.zero { background: #b71c1c; }
-
-.fleet-controls { display: flex; flex-direction: column; gap: 7px; margin-bottom: 9px; }
-.fleet-filter-tabs { display: flex; gap: 5px; }
-.fleet-tab { flex: 1; padding: 5px 6px; font-size: 11.5px; font-weight: 700; border-radius: 7px; border: 1.5px solid #cfd8dc; background: #ffffff; color: #37474f; cursor: pointer; text-align: center; transition: all 0.15s; }
-.fleet-tab:hover { background: #eceff1; }
-.fleet-tab.active-all { background: #0d47a1; color: #ffffff; border-color: #0d47a1; }
-.fleet-tab.active-on { background: #1b5e20; color: #ffffff; border-color: #1b5e20; }
-.fleet-tab.active-off { background: #b71c1c; color: #ffffff; border-color: #b71c1c; }
-
-.fleet-search-wrap { position: relative; }
-.fleet-search-input { width: 100%; padding: 7px 28px 7px 10px; font-size: 12.5px; border: 1.5px solid #bbdefb; border-radius: 7px; background: #ffffff; color: #263238; font-weight: 600; outline: none; text-transform: uppercase; }
-.fleet-search-input::placeholder { text-transform: none; }
-.fleet-search-input:focus { border-color: #1976d2; }
-.fleet-search-clear { position: absolute; right: 7px; top: 50%; transform: translateY(-50%); background: #cfd8dc; color: #263238; border: none; border-radius: 50%; width: 18px; height: 18px; font-size: 11px; font-weight: 700; cursor: pointer; display: none; align-items: center; justify-content: center; line-height: 1; padding: 0; }
-
-.fleet-accordion-list { display: flex; flex-direction: column; gap: 6px; }
-.fleet-acc-item { background: #ffffff; border: 1px solid #cfd8dc; border-radius: 8px; overflow: hidden; transition: border-color 0.2s; }
-.fleet-acc-item.selected-model { border: 1.5px solid #1976d2; box-shadow: 0 2px 6px rgba(25, 118, 210, 0.12); }
-.fleet-acc-header { display: flex; justify-content: space-between; align-items: center; padding: 7px 10px; cursor: pointer; background: #ffffff; user-select: none; gap: 6px; }
-.fleet-acc-header:hover { background: #f1f8ff; }
-.fleet-acc-left { display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 700; color: #1a237e; min-width: 0; }
-.fleet-acc-arrow { font-size: 10px; color: #546e7a; width: 12px; display: inline-block; flex-shrink: 0; }
-.fleet-acc-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.fleet-acc-badges { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
-.badge-on { background: #e8f5e9; color: #1b5e20; border: 1px solid #81c784; padding: 2px 6px; border-radius: 5px; font-size: 11px; font-weight: 700; }
-.badge-off { background: #ffebee; color: #b71c1c; border: 1px solid #ef9a9a; padding: 2px 6px; border-radius: 5px; font-size: 11px; font-weight: 700; }
-
-.fleet-acc-body { display: none; padding: 8px 10px; background: #fafcff; border-top: 1px dashed #d0e3ff; }
-.fleet-acc-body.open { display: block; }
-.fleet-acc-actions { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; font-size: 11px; color: #546e7a; }
-.btn-select-model-mini { background: #1976d2; color: #fff; border: none; border-radius: 5px; padding: 3px 8px; font-size: 11px; font-weight: 700; cursor: pointer; }
-.btn-select-model-mini:hover { background: #0d47a1; }
-.fleet-veh-grid { display: flex; flex-wrap: wrap; gap: 5px; }
-.veh-tag { font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 5px; display: inline-flex; align-items: center; gap: 4px; }
-.veh-tag.on { background: #e8f5e9; color: #1b5e20; border: 1px solid #a5d6a7; }
-.veh-tag.off { background: #ffebee; color: #b71c1c; border: 1px solid #ef9a9a; }
-.veh-tag.highlight { outline: 2px solid #ff9800; box-shadow: 0 0 6px rgba(255, 152, 0, 0.5); }
-
 /* বুকিং আইডি দিয়ে স্ট্যাটাস ও ডিটেইলস সার্চ প্যানেল */
 .status-check-panel { background: #fffde7; border-bottom: 2px solid #ffb300; padding: 12px 15px; }
 .status-check-title { font-size: 13px; font-weight: 700; color: #e65100; margin-bottom: 7px; display: flex; align-items: center; gap: 5px; }
@@ -97,14 +54,21 @@ input[readonly] { background-color: #f5f7fa; color: #37474f; font-weight: 600; }
 .btn-mappls { flex: 1.2; min-width: 135px; background: #fff3e0; color: #e65100; border: 1.5px solid #ef6c00; padding: 9px 6px; font-size: 12.5px; font-weight: 700; border-radius: 8px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 4px; transition: background 0.2s; }
 .btn-mappls:hover { background: #ffe0b2; }
 .status-msg { font-size: 12.5px; color: #0d47a1; background: #e3f2fd; padding: 9px 11px; border-radius: 6px; margin-bottom: 12px; display: none; font-weight: 600; line-height: 1.45; }
-.avail-badge { padding: 9px 12px; border-radius: 8px; font-size: 13px; font-weight: 700; margin-top: 6px; display: flex; flex-direction: column; gap: 5px; line-height: 1.4; }
-.avail-yes { background: #e8f5e9; color: #1b5e20; border: 1px solid #a5d6a7; }
-.avail-no { background: #ffebee; color: #b71c1c; border: 1px solid #ef9a9a; }
-.avail-check { background: #fff8e1; color: #e65100; border: 1px solid #ffe082; }
-.model-veh-list { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
-.model-veh-chip { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 4px; }
+
+/* গাড়ির মডেল অনুযায়ী Active ও Inactive স্ট্যাটাস বক্স */
+.avail-badge { padding: 10px 12px; border-radius: 8px; font-size: 13px; font-weight: 700; margin-top: 7px; display: flex; flex-direction: column; gap: 6px; line-height: 1.4; }
+.avail-yes { background: #e8f5e9; color: #1b5e20; border: 1.5px solid #81c784; }
+.avail-no { background: #ffebee; color: #b71c1c; border: 1.5px solid #ef9a9a; }
+.avail-check { background: #fff8e1; color: #e65100; border: 1.5px solid #ffe082; }
+.avail-count-pills { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.count-pill-total { background: #eceff1; color: #263238; border: 1px solid #cfd8dc; padding: 2px 8px; border-radius: 5px; font-size: 11.5px; font-weight: 700; }
+.count-pill-active { background: #ffffff; color: #1b5e20; border: 1px solid #66bb6a; padding: 2px 8px; border-radius: 5px; font-size: 11.5px; font-weight: 700; }
+.count-pill-inactive { background: #ffffff; color: #b71c1c; border: 1px solid #e57373; padding: 2px 8px; border-radius: 5px; font-size: 11.5px; font-weight: 700; }
+.model-veh-list { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; padding-top: 6px; border-top: 1px dashed rgba(0,0,0,0.12); }
+.model-veh-chip { font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 5px; }
 .model-veh-chip.on { background: #ffffff; color: #1b5e20; border: 1px solid #81c784; }
 .model-veh-chip.off { background: #ffffff; color: #b71c1c; border: 1px solid #ef9a9a; }
+
 .helper-text { font-size: 11.5px; color: #546e7a; margin-top: 4px; display: block; }
 .checkbox-row { display: flex; align-items: center; gap: 8px; background: #f8f9fa; padding: 10px 12px; border-radius: 8px; border: 1px solid #e0e0e0; margin-bottom: 14px; cursor: pointer; }
 .checkbox-row input[type="checkbox"] { width: 18px; height: 18px; margin: 0; cursor: pointer; }
@@ -148,26 +112,6 @@ input[readonly] { background-color: #f5f7fa; color: #37474f; font-weight: 600; }
   <div class="live-banner">
     <span id="liveSyncStatus">🔄 লাইভ রেট ও গাড়ির প্রাপ্যতা সিঙ্ক হচ্ছে...</span>
     <button type="button" class="refresh-btn" onclick="fetchLiveData(true)">🔄 রিফ্রেশ</button>
-  </div>
-
-  <!-- ১০০+ গাড়ির জন্য কমপ্যাক্ট অ্যাকর্ডিয়ন + সার্চ + ফিল্টার ফ্লিট ড্যাশবোর্ড -->
-  <div class="fleet-live-panel">
-    <div class="fleet-live-title">
-      <span>🚘 লাইভ ফ্লিট ড্যাশবোর্ড:</span>
-      <span class="fleet-total-pill" id="totalOnlineCarsPill">যাচাই হচ্ছে...</span>
-    </div>
-    <div class="fleet-controls">
-      <div class="fleet-filter-tabs">
-        <button type="button" class="fleet-tab active-all" id="tabFilterAll" onclick="setFleetFilter('all')">সবগুলো (0)</button>
-        <button type="button" class="fleet-tab" id="tabFilterOn" onclick="setFleetFilter('active')">🟢 শুধু ফ্রি (0)</button>
-        <button type="button" class="fleet-tab" id="tabFilterOff" onclick="setFleetFilter('inactive')">🔴 ট্রিপে / অফ (0)</button>
-      </div>
-      <div class="fleet-search-wrap">
-        <input type="text" class="fleet-search-input" id="fleetSearchInput" placeholder="🔍 গাড়ির নম্বর বা মডেল খুঁজুন (যেমন: 2504, 7883, Eeco)..." oninput="onFleetSearchInput()">
-        <button type="button" class="fleet-search-clear" id="fleetSearchClearBtn" onclick="clearFleetSearch()" title="মুছুন">✕</button>
-      </div>
-    </div>
-    <div class="fleet-accordion-list" id="fleetChipsContainer"></div>
   </div>
 
   <!-- বুকিং আইডি সার্চ প্যানেল -->
@@ -325,8 +269,6 @@ document.getElementById("travelDate").value = localIsoDate;
 document.getElementById("returnDate").value = localIsoDate;
 var typingTimer = null;
 var lastQueriedPair = "";
-var currentFleetFilter = "all";
-var openFleetModels = {};
 
 var rateList = [
   { model: "Maruti Eeco", seat: "6+1 Seater (7 Seater)", rate: 11, minKm: 300, night: 500, wait: 100 },
@@ -364,12 +306,7 @@ function parseNum(val) {
   var cleaned = String(val).replace(/[^0-9.]/g, "");
   return parseFloat(cleaned) || 0;
 }
-function shortenModelName(modelName) {
-  return String(modelName || "")
-    .replace("Tata Winger Ambulance (ICU/Ventilation Support) Full Setup", "Winger ICU Amb.")
-    .replace("Tata Winger Ambulance (Normal Mode)", "Winger Normal Amb.")
-    .replace("Tata Winger 13 Plus D", "Winger 13+D");
-}
+
 function findAvailForModel(modelName) {
   if (liveAvailabilityData[modelName]) return liveAvailabilityData[modelName];
   var target = normKey(modelName);
@@ -386,7 +323,7 @@ function parseVehicleItem(v, idx, avCount) {
     var pKey = normPlate(cleanStr);
     var isBusy = !!busyVehicleNumbersMap[pKey];
     var isAct = isBusy ? false : (idx < avCount);
-    return { number: cleanStr, isActive: isAct, statusLabel: isBusy ? "Inactive (On Trip)" : (isAct ? "Active" : "Inactive") };
+    return { number: cleanStr, isActive: isAct, statusLabel: isBusy ? "Inactive (Confirmed Trip)" : (isAct ? "Active" : "Inactive") };
   }
   if (v && typeof v === "object") {
     var num = String(v.carNo || v.number || v.vehicleNo || v.regNo || v.plate || "").trim();
@@ -397,7 +334,7 @@ function parseVehicleItem(v, idx, avCount) {
     var isActive = false;
     if (isBusy2) {
       isActive = false;
-      rawStatus = "Inactive (On Trip)";
+      rawStatus = "Inactive (Confirmed Trip)";
     } else if (typeof v.available === "boolean") {
       isActive = v.available;
     } else if (typeof v.active === "boolean") {
@@ -438,32 +375,6 @@ function getModelCounts(info) {
   return { available: avCount, inactive: inactCount, total: totRegistered, vehicles: [] };
 }
 
-function setFleetFilter(mode) {
-  currentFleetFilter = mode;
-  document.getElementById("tabFilterAll").className = "fleet-tab" + (mode === "all" ? " active-all" : "");
-  document.getElementById("tabFilterOn").className = "fleet-tab" + (mode === "active" ? " active-on" : "");
-  document.getElementById("tabFilterOff").className = "fleet-tab" + (mode === "inactive" ? " active-off" : "");
-  renderFleetLivePanel();
-}
-
-function onFleetSearchInput() {
-  var inp = document.getElementById("fleetSearchInput");
-  var clearBtn = document.getElementById("fleetSearchClearBtn");
-  clearBtn.style.display = inp.value.trim() ? "flex" : "none";
-  renderFleetLivePanel();
-}
-
-function clearFleetSearch() {
-  document.getElementById("fleetSearchInput").value = "";
-  document.getElementById("fleetSearchClearBtn").style.display = "none";
-  renderFleetLivePanel();
-}
-
-function toggleModelAccordion(modelName) {
-  openFleetModels[modelName] = !openFleetModels[modelName];
-  renderFleetLivePanel();
-}
-
 function renderDropdownAndPanels() {
   var carSelect = document.getElementById("carModel");
   var prevVal = carSelect.value;
@@ -502,211 +413,8 @@ function renderDropdownAndPanels() {
       }
     }
   }
-  renderFleetLivePanel();
   updateModelAvailabilityUI();
   autoDetectNightCharge();
-}
-
-function renderFleetLivePanel() {
-  var pill = document.getElementById("totalOnlineCarsPill");
-  var container = document.getElementById("fleetChipsContainer");
-  var tabAll = document.getElementById("tabFilterAll");
-  var tabOn = document.getElementById("tabFilterOn");
-  var tabOff = document.getElementById("tabFilterOff");
-  var rawSearch = (document.getElementById("fleetSearchInput").value || "").trim();
-  var searchQuery = rawSearch.toLowerCase();
-  var searchPlateNorm = normPlate(rawSearch);
-  var selectedModel = document.getElementById("carModel").value;
-
-  container.innerHTML = "";
-  var keys = Object.keys(liveAvailabilityData);
-  if (keys.length === 0) {
-    pill.className = "fleet-total-pill zero";
-    pill.innerText = "যাচাই হচ্ছে...";
-    var loadingSpan = document.createElement("div");
-    loadingSpan.style.cssText = "font-size:12px;color:#546e7a;padding:6px 4px;";
-    loadingSpan.textContent = "⏳ সার্ভার থেকে গাড়ির লাইভ তথ্য আনা হচ্ছে...";
-    container.appendChild(loadingSpan);
-    return;
-  }
-
-  var totalAvailable = 0;
-  var totalInactive = 0;
-  var totalAll = 0;
-
-  keys.forEach(function(modelName) {
-    var c = getModelCounts(liveAvailabilityData[modelName]);
-    totalAvailable += c.available;
-    totalInactive += c.inactive;
-    totalAll += c.total;
-  });
-
-  tabAll.innerText = "সবগুলো (" + totalAll + ")";
-  tabOn.innerText = "🟢 শুধু ফ্রি (" + totalAvailable + ")";
-  tabOff.innerText = "🔴 ট্রিপে / অফ (" + totalInactive + ")";
-
-  if (totalAvailable > 0) {
-    pill.className = "fleet-total-pill";
-    pill.innerText = "মোট: " + totalAll + " | 🟢 " + totalAvailable + " ফ্রি • 🔴 " + totalInactive + " ট্রিপে/অফ";
-  } else {
-    pill.className = "fleet-total-pill zero";
-    pill.innerText = "মোট: " + totalAll + " | 🟢 0 ফ্রি • 🔴 " + totalInactive + " ট্রিপে/অফ";
-  }
-
-  var renderedModels = 0;
-
-  keys.forEach(function(modelName) {
-    var info = liveAvailabilityData[modelName];
-    var c = getModelCounts(info);
-    if (c.total === 0) return;
-
-    if (currentFleetFilter === "active" && c.available === 0) return;
-    if (currentFleetFilter === "inactive" && c.inactive === 0) return;
-
-    var parsedVehicles = c.vehicles;
-
-    var filteredVehicles = parsedVehicles.filter(function(v) {
-      if (currentFleetFilter === "active" && !v.isActive) return false;
-      if (currentFleetFilter === "inactive" && v.isActive) return false;
-      return true;
-    });
-
-    var modelMatchesSearch = !searchQuery ||
-      modelName.toLowerCase().indexOf(searchQuery) !== -1 ||
-      shortenModelName(modelName).toLowerCase().indexOf(searchQuery) !== -1;
-
-    var matchingVehicles = filteredVehicles.filter(function(v) {
-      if (!searchQuery) return true;
-      var vNorm = normPlate(v.number);
-      return v.number.toLowerCase().indexOf(searchQuery) !== -1 ||
-             (searchPlateNorm.length >= 2 && vNorm.indexOf(searchPlateNorm) !== -1);
-    });
-
-    if (searchQuery && !modelMatchesSearch && matchingVehicles.length === 0) {
-      return;
-    }
-
-    var vehiclesToShow = (searchQuery && !modelMatchesSearch) ? matchingVehicles : filteredVehicles;
-    var isExpanded = searchQuery ? true : !!openFleetModels[modelName];
-
-    var itemDiv = document.createElement("div");
-    itemDiv.className = "fleet-acc-item" + (normKey(selectedModel) === normKey(modelName) ? " selected-model" : "");
-
-    var headerDiv = document.createElement("div");
-    headerDiv.className = "fleet-acc-header";
-    headerDiv.onclick = (function(m) { return function() { toggleModelAccordion(m); }; })(modelName);
-
-    var leftDiv = document.createElement("div");
-    leftDiv.className = "fleet-acc-left";
-
-    var arrowSpan = document.createElement("span");
-    arrowSpan.className = "fleet-acc-arrow";
-    arrowSpan.textContent = isExpanded ? "▼" : "▶";
-
-    var nameSpan = document.createElement("span");
-    nameSpan.className = "fleet-acc-name";
-    nameSpan.textContent = shortenModelName(modelName) + " (" + c.total + ")";
-    nameSpan.title = modelName;
-
-    leftDiv.appendChild(arrowSpan);
-    leftDiv.appendChild(nameSpan);
-
-    var badgesDiv = document.createElement("div");
-    badgesDiv.className = "fleet-acc-badges";
-
-    if (c.available > 0 && currentFleetFilter !== "inactive") {
-      var bOn = document.createElement("span");
-      bOn.className = "badge-on";
-      bOn.textContent = "🟢 " + c.available + " ফ্রি";
-      badgesDiv.appendChild(bOn);
-    }
-    if (c.inactive > 0 && currentFleetFilter !== "active") {
-      var bOff = document.createElement("span");
-      bOff.className = "badge-off";
-      bOff.textContent = "🔴 " + c.inactive + " Inactive";
-      badgesDiv.appendChild(bOff);
-    }
-
-    headerDiv.appendChild(leftDiv);
-    headerDiv.appendChild(badgesDiv);
-    itemDiv.appendChild(headerDiv);
-
-    var bodyDiv = document.createElement("div");
-    bodyDiv.className = "fleet-acc-body" + (isExpanded ? " open" : "");
-
-    var actionRow = document.createElement("div");
-    actionRow.className = "fleet-acc-actions";
-    var fullTitleSpan = document.createElement("span");
-    fullTitleSpan.textContent = modelName;
-    fullTitleSpan.style.fontWeight = "600";
-
-    var pickBtn = document.createElement("button");
-    pickBtn.type = "button";
-    pickBtn.className = "btn-select-model-mini";
-    pickBtn.textContent = "✓ এই মডেল বেছে নিন";
-    pickBtn.onclick = (function(m) {
-      return function(e) {
-        e.stopPropagation();
-        pickCarModel(m);
-      };
-    })(modelName);
-
-    actionRow.appendChild(fullTitleSpan);
-    actionRow.appendChild(pickBtn);
-    bodyDiv.appendChild(actionRow);
-
-    var gridDiv = document.createElement("div");
-    gridDiv.className = "fleet-veh-grid";
-
-    if (vehiclesToShow.length > 0) {
-      vehiclesToShow.forEach(function(v) {
-        var tag = document.createElement("span");
-        var vNorm = normPlate(v.number);
-        var isHighlight = searchQuery && (
-          v.number.toLowerCase().indexOf(searchQuery) !== -1 ||
-          (searchPlateNorm.length >= 2 && vNorm.indexOf(searchPlateNorm) !== -1)
-        );
-        var offLabel = (v.statusLabel && v.statusLabel.toLowerCase().indexOf("on trip") !== -1)
-          ? " (Inactive - On Trip)"
-          : " (Inactive)";
-        tag.className = "veh-tag " + (v.isActive ? "on" : "off") + (isHighlight ? " highlight" : "");
-        tag.textContent = (v.isActive ? "🟢 " : "🔴 ") + v.number + (v.isActive ? " (Active)" : offLabel);
-        gridDiv.appendChild(tag);
-      });
-    } else {
-      var fallbackNote = document.createElement("span");
-      fallbackNote.style.cssText = "font-size:11.5px;color:#546e7a;";
-      fallbackNote.textContent = "🟢 " + c.available + "টি ফ্রি • 🔴 " + c.inactive + "টি Inactive (গাড়ির নম্বর শীটে আপডেট হচ্ছে)";
-      gridDiv.appendChild(fallbackNote);
-    }
-
-    bodyDiv.appendChild(gridDiv);
-    itemDiv.appendChild(bodyDiv);
-    container.appendChild(itemDiv);
-    renderedModels++;
-  });
-
-  if (renderedModels === 0) {
-    var emptyDiv = document.createElement("div");
-    emptyDiv.style.cssText = "font-size:12px;color:#546e7a;text-align:center;padding:8px;background:#fff;border-radius:7px;border:1px dashed #cfd8dc;";
-    emptyDiv.textContent = searchQuery
-      ? ("🔍 '" + rawSearch + "' নম্বরের বা মডেলের কোনো গাড়ি পাওয়া যায়নি।")
-      : "এই ফিল্টারে কোনো গাড়ি নেই।";
-    container.appendChild(emptyDiv);
-  }
-}
-
-function pickCarModel(modelName) {
-  var carSelect = document.getElementById("carModel");
-  for (var i = 0; i < carSelect.options.length; i++) {
-    if (normKey(carSelect.options[i].value) === normKey(modelName)) {
-      carSelect.selectedIndex = i;
-      break;
-    }
-  }
-  handleModelChange();
-  renderFleetLivePanel();
-  carSelect.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
 function updateModelAvailabilityUI() {
@@ -718,25 +426,45 @@ function updateModelAvailabilityUI() {
   box.innerHTML = "";
   if (info) {
     var c = getModelCounts(info);
-    var summaryLine = document.createElement("div");
+
+    var titleLine = document.createElement("div");
     if (c.available > 0) {
       box.className = "avail-badge avail-yes";
-      var extraText = c.inactive > 0 ? (" • 🔴 " + c.inactive + " Inactive") : "";
-      summaryLine.textContent = model + " (" + c.total + ") • 🟢 " + c.available + " Active (Available)" + extraText;
+      titleLine.textContent = "✅ " + model + " — বুকিংয়ের জন্য উপলব্ধ (Available)";
       submitBtn.disabled = false;
       submitSmsBtn.disabled = false;
     } else if (c.total === 0) {
       box.className = "avail-badge avail-no";
-      summaryLine.textContent = "🔴 Not Available — এই মডেলের কোনো গাড়ি নিবন্ধিত নেই";
+      titleLine.textContent = "🔴 Not Available — এই মডেলের কোনো গাড়ি নিবন্ধিত নেই";
       submitBtn.disabled = true;
       submitSmsBtn.disabled = true;
     } else {
       box.className = "avail-badge avail-no";
-      summaryLine.textContent = model + " (" + c.total + ") • 🔴 " + c.inactive + " Inactive (Not Available)";
+      titleLine.textContent = "🔴 Not Available — এই মডেলের সব গাড়ি বর্তমানে ব্যস্ত / Inactive";
       submitBtn.disabled = true;
       submitSmsBtn.disabled = true;
     }
-    box.appendChild(summaryLine);
+    box.appendChild(titleLine);
+
+    var pillsWrap = document.createElement("div");
+    pillsWrap.className = "avail-count-pills";
+
+    var pTotal = document.createElement("span");
+    pTotal.className = "count-pill-total";
+    pTotal.textContent = "মোট গাড়ি: " + c.total;
+
+    var pAct = document.createElement("span");
+    pAct.className = "count-pill-active";
+    pAct.textContent = "🟢 Active: " + c.available + " টি";
+
+    var pInact = document.createElement("span");
+    pInact.className = "count-pill-inactive";
+    pInact.textContent = "🔴 Inactive: " + c.inactive + " টি";
+
+    pillsWrap.appendChild(pTotal);
+    pillsWrap.appendChild(pAct);
+    pillsWrap.appendChild(pInact);
+    box.appendChild(pillsWrap);
 
     if (c.vehicles && c.vehicles.length > 0) {
       var listWrap = document.createElement("div");
@@ -1005,7 +733,6 @@ function handleReturnDateChange() {
 function handleModelChange() {
   updateModelAvailabilityUI();
   autoDetectNightCharge();
-  renderFleetLivePanel();
 }
 function calculateNightCount() {
   var tDate = document.getElementById("travelDate").value;
